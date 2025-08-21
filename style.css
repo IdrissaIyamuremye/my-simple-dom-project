@@ -1,0 +1,32 @@
+body{
+    background-color: rgba(58, 58, 121, 0.922);
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    justify-content: center;
+}   
+.container{
+    border: 2px solid white;
+    width: fit-content;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+}
+
+h1{
+    color: white;
+    font-weight: 700;
+}
+ul{
+    list-style: none;
+    padding: 0px;
+
+    
+}
+li.list-items{
+    border: 1px solid black;
+    height: 30px;
+    text-align: center;
+    font-size: 1.2rem;
+    background-color: white;
+}
